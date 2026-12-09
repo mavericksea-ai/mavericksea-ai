@@ -81,7 +81,7 @@ Selected from 15 merged pull requests in 5 projects I use and study. The pattern
 <p><a href="https://github.com/PatrickJS/awesome-cursorrules/issues/472"><b>PatrickJS/awesome-cursorrules #472</b></a><br/><sub>[Rule]: Jest unit testing rule: &quot;Limit to 3-5 focused tests per file&quot; cuts bug detection</sub></p>
 </td></tr>
 </table>
-<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-08 UTC.</sub>
+<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-09 UTC.</sub>
 <!-- activity:end -->
 
 ---

@@ -81,7 +81,7 @@ Selected from 15 merged pull requests in 5 projects I use and study. The pattern
 <p><a href="https://github.com/anthropics/claude-code/issues/105497"><b>anthropics/claude-code #105497</b></a><br/><sub>[BUG] Native plugin eval LLM grader misgrades literal NBSP; equivalent escaped Python literals grade correctly</sub></p>
 </td></tr>
 </table>
-<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-16 UTC.</sub>
+<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-17 UTC.</sub>
 <!-- activity:end -->
 
 ---

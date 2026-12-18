@@ -77,11 +77,11 @@ Selected from 15 merged pull requests in 5 projects I use and study. The pattern
 </td></tr>
 <tr><td colspan="2" valign="top"><h3>Reported issues</h3>
 <p><a href="https://github.com/BerriAI/litellm/issues/45830"><b>BerriAI/litellm #45830</b></a><br/><sub>[Bug]: Anthropic batch accounting undercounts 1h cache writes and omits web-search fees</sub></p>
+<p><a href="https://github.com/microsoft/vscode/issues/340782"><b>microsoft/vscode #340782</b></a><br/><sub>Claude agent host: auxiliary model can be persisted as the answering model</sub></p>
 <p><a href="https://github.com/addyosmani/agent-skills/issues/432"><b>addyosmani/agent-skills #432</b></a><br/><sub>Drift data for 3 of these skills across the sonnet-4-6 → sonnet-5 release</sub></p>
-<p><a href="https://github.com/anthropics/claude-code/issues/105497"><b>anthropics/claude-code #105497</b></a><br/><sub>[BUG] Native plugin eval LLM grader misgrades literal NBSP; equivalent escaped Python literals grade correctly</sub></p>
 </td></tr>
 </table>
-<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-17 UTC.</sub>
+<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-18 UTC.</sub>
 <!-- activity:end -->
 
 ---

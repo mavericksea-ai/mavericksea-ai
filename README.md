@@ -81,7 +81,7 @@ Selected from 15 merged pull requests in 5 projects I use and study. The pattern
 <p><a href="https://github.com/addyosmani/agent-skills/issues/432"><b>addyosmani/agent-skills #432</b></a><br/><sub>Drift data for 3 of these skills across the sonnet-4-6 → sonnet-5 release</sub></p>
 </td></tr>
 </table>
-<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-20 UTC.</sub>
+<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-21 UTC.</sub>
 <!-- activity:end -->
 
 ---

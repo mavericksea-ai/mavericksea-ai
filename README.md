@@ -71,9 +71,9 @@ Selected from 15 merged pull requests in 5 projects I use and study. The pattern
 <p><a href="https://github.com/addyosmani/agent-skills/pull/694"><b>addyosmani/agent-skills #694</b></a><br/><sub>fix(constraints): enforce security and accessibility quality gates</sub></p>
 <p><a href="https://github.com/NVIDIA/SkillEvaluator/pull/242"><b>NVIDIA/SkillEvaluator #242</b></a><br/><sub>Add opt-in Unicode character facts for Tier 3 judges</sub></p>
 </td><td width="50%" valign="top"><h3>◌ Under review</h3>
+<p><a href="https://github.com/promptfoo/promptfoo/pull/12005"><b>promptfoo/promptfoo #12005</b></a><br/><sub>feat(eval): add character facts template filter</sub></p>
 <p><a href="https://github.com/addyosmani/agent-skills/pull/899"><b>addyosmani/agent-skills #899</b></a><br/><sub>test(evals): let two cases pass when their skill stops to ask the user</sub></p>
 <p><a href="https://github.com/harbor-framework/harbor/pull/3356"><b>harbor-framework/harbor #3356</b></a><br/><sub>Group pass@k outcomes by task identity, not display name</sub></p>
-<p><a href="https://github.com/BerriAI/litellm/pull/45834"><b>BerriAI/litellm #45834</b></a><br/><sub>fix(batches): account for Anthropic cache TTL and search fees</sub></p>
 </td></tr>
 <tr><td colspan="2" valign="top"><h3>Reported issues</h3>
 <p><a href="https://github.com/microsoft/vscode/issues/340782"><b>microsoft/vscode #340782</b></a><br/><sub>Claude agent host: auxiliary model can be persisted as the answering model</sub></p>
@@ -81,7 +81,7 @@ Selected from 15 merged pull requests in 5 projects I use and study. The pattern
 <p><a href="https://github.com/BerriAI/litellm/issues/45830"><b>BerriAI/litellm #45830</b></a><br/><sub>[Bug]: Anthropic batch accounting undercounts 1h cache writes and omits web-search fees</sub></p>
 </td></tr>
 </table>
-<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-25 UTC.</sub>
+<sub>Public external PRs and issues · ordered by latest activity · refreshed 2026-12-26 UTC.</sub>
 <!-- activity:end -->
 
 ---

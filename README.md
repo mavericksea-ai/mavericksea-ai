@@ -31,17 +31,19 @@ Driftproof runs the same tasks with a skill, without it, and with a same-length 
 </td>
 <td width="50%" valign="top">
 <h3>Read the findings</h3>
-<p>Latest report, on Haiku 5.5 and Sonnet 5.5: We gave Claude a Jest rules file from the awesome-cursorrules list and asked it to write tests for 12 small projects with bugs planted in them. With the file, Sonnet's tests caught every planted bug in 2.5% of attempts against 65.8% with no file (share of attempts that caught every bug), and caught 9.5 points fewer of the planted bugs, 85.3% against 94.8% (share of planted bugs caught).</p>
-<a href="https://driftproofhq.com/reports/021/"><b>Report 021 →</b></a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.24519141">Data on Zenodo</a> &nbsp;·&nbsp; <a href="https://driftproofhq.com/writing/three-releases/">Three model releases later</a>
+<p>I tested five of Reddit's most upvoted CLAUDE.md lines, each one alone against no file, on Opus and Sonnet 5.5 and 5.6. None clearly helped. "Don't edit the tests" stopped Claude from fixing outdated tests every time: 0% fixed, against 100% with no file, on all four models.</p>
+<a href="https://driftproofhq.com/reports/023/"><b>Report 023 →</b></a> &nbsp;·&nbsp; <a href="https://driftproofhq.com/reports/024/">Report 024</a> &nbsp;·&nbsp; <a href="https://driftproofhq.com/reports/">All reports</a>
 </td>
 </tr>
 </table>
+
+**Try [Waiter](https://github.com/driftproofhq/waiter), a one-sentence skill.** Claude starts cooking before it takes your order; this makes it ask first. Across 8 small coding jobs on Opus 5.5 with a simulated user, 91% of what the user wanted reached the code with it installed, against 60% without. [Report 022 →](https://driftproofhq.com/reports/022/)
 
 **Not sure a skill of yours still helps?** Send it and I will measure it for free on Haiku 5.5 and Sonnet 5.5, against no skill and against a placebo, and publish the result whatever it says. Text-only skills, first 50 requests. [Request a measurement →](https://driftproofhq.com/measure/)
 
 ## 02 / Fixes that shipped
 
-Selected from 15 merged pull requests in 5 projects I use and study. The pattern behind them is written up in [Reported, Not Measured](https://zenodo.org/records/24136677) (version 2, November 2026): 26 defects in 15 evaluation tools, each one reproduced, 13 fixed upstream so far.
+Selected from 16 merged pull requests in 5 projects I use and study. The pattern behind them is written up in [Reported, Not Measured](https://zenodo.org/records/24136677) (version 2, November 2026): 26 defects in 15 evaluation tools, each one reproduced, 13 fixed upstream so far.
 
 | Where | Why the fix matters |
 | :--- | :--- |
@@ -57,6 +59,7 @@ Selected from 15 merged pull requests in 5 projects I use and study. The pattern
 - agent-skills [#578](https://github.com/addyosmani/agent-skills/pull/578): Preserve on-disk edits when expanding simplify-ignore sections.
 - agent-skills [#598](https://github.com/addyosmani/agent-skills/pull/598), [#615](https://github.com/addyosmani/agent-skills/pull/615): Align ADR grading and templates with the expected status and date.
 - agent-skills [#600](https://github.com/addyosmani/agent-skills/pull/600), [#614](https://github.com/addyosmani/agent-skills/pull/614): Strengthen floor-guard checks for untracked files, deletions, thresholds, and diff parsing.
+- agent-skills [#667](https://github.com/addyosmani/agent-skills/pull/667): Record behavioral eval runs so they can be regraded later.
 - agent-skills [#694](https://github.com/addyosmani/agent-skills/pull/694): Make the security and accessibility gate examples fail the build on blocking findings.
 - SkillEvaluator [#242](https://github.com/NVIDIA/SkillEvaluator/pull/242): Add opt-in character facts so a judge can tell a non-breaking space from a plain space.
 
@@ -90,4 +93,4 @@ Selected from 15 merged pull requests in 5 projects I use and study. The pattern
 
 [hello@driftproofhq.com](mailto:hello@driftproofhq.com) · [driftproofhq.com](https://driftproofhq.com)
 
-<sub>Contribution statuses checked November 13, 2026.</sub>
+<sub>Contribution statuses checked December 29, 2026.</sub>
